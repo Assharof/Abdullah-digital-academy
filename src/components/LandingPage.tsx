@@ -11,8 +11,8 @@ const WHATSAPP = "https://wa.link/04ssuv";
 const VSL_EMBED = "https://www.youtube.com/embed/4QDk3of-SLA";
 
 /* [REVIEW] Price & values are assumptions — confirm and edit. */
-const PRICE = "₦20,000";
-const TOTAL_VALUE = "₦197,000";
+const PRICE = "₦50,000";
+const TOTAL_VALUE = "₦250,000";
 
 /* ---------- Inline SVG icons ---------- */
 const Icon = {
@@ -70,10 +70,10 @@ const BENEFITS = [
 
 const OFFER = [
   { name: "The Complete Affiliate Income System", d: "The full step-by-step program — from setup to your first commissions and beyond.", value: "₦80,000", bonus: false },
-  { name: "Bonus #1 — Traffic & Audience Playbook", d: "Free and paid traffic methods to keep buyers flowing to your offers.", value: "₦35,000", bonus: true },
-  { name: "Bonus #2 — Done-For-You Templates", d: "Swipe files, scripts and templates so you never start from a blank page.", value: "₦25,000", bonus: true },
+  { name: "Bonus #1 — Traffic & Audience Playbook", d: "Free and paid traffic methods to keep buyers flowing to your offers.", value: "₦60,000", bonus: true },
+  { name: "Bonus #2 — Done-For-You Templates", d: "Swipe files, scripts and templates so you never start from a blank page.", value: "₦40,000", bonus: true },
   { name: "Bonus #3 — Private Community Access", d: "A focused group of action-takers and mentors cheering you on.", value: "₦30,000", bonus: true },
-  { name: "Bonus #4 — Direct Support & Guidance", d: "Get unstuck fast with ongoing help when you need it most.", value: "₦27,000", bonus: true },
+  { name: "Bonus #4 — Direct Support & Guidance", d: "Get unstuck fast with ongoing help when you need it most.", value: "₦40,000", bonus: true },
 ];
 
 const TESTIMONIALS = [
@@ -537,10 +537,10 @@ export default function LandingPage() {
           {/* Receipt / value stack */}
           <div className="receipt fade-in">
             <div className="receipt-line"><span>Complete Affiliate Income System</span><span>₦80,000</span></div>
-            <div className="receipt-line"><span>+ Traffic &amp; Audience Playbook</span><span>₦35,000</span></div>
-            <div className="receipt-line"><span>+ Done-For-You Templates</span><span>₦25,000</span></div>
+            <div className="receipt-line"><span>+ Traffic &amp; Audience Playbook</span><span>₦60,000</span></div>
+            <div className="receipt-line"><span>+ Done-For-You Templates</span><span>₦40,000</span></div>
             <div className="receipt-line"><span>+ Private Community Access</span><span>₦30,000</span></div>
-            <div className="receipt-line"><span>+ Direct Support &amp; Guidance</span><span>₦27,000</span></div>
+            <div className="receipt-line"><span>+ Direct Support &amp; Guidance</span><span>₦40,000</span></div>
             <p className="receipt-total">Total value: <span className="strike">{TOTAL_VALUE}</span></p>
             <p className="receipt-today">Today: {PRICE}</p>
             <a className="btn btn-primary btn-lg btn-block" href={AFFILIATE} target="_blank" rel="noopener noreferrer">
